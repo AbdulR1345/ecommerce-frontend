@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium Wireless Headphones - Product Details | E-kart">
+  <title>Premium Wireless Headphones | E-kart</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('ekart-theme');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__icon">E</span>
+        E-kart
+      </a>
+      <button class="mobile-menu-btn" type="button" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="main-nav">
+        <a href="index.html" class="nav__link nav__link--active">Shop</a>
+        <a href="#" class="nav__link">New Arrivals</a>
+        <a href="#" class="nav__link">Sale</a>
+        <a href="#" class="nav__link">About</a>
+      </nav>
+      <div class="header__search">
+        <span class="search-input__icon">🔍</span>
+        <input type="search" class="search-input" placeholder="Search products..." aria-label="Search products">
+      </div>
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <span class="theme-toggle__sun">☀️</span>
+          <span class="theme-toggle__moon">🌙</span>
+        </button>
+        <a href="cart.html" class="cart-btn">
+          🛒 Cart
+          <span class="cart-btn__badge" data-cart-count>3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb__sep">/</span>
+        <a href="index.html">Electronics</a>
+        <span class="breadcrumb__sep">/</span>
+        <span class="breadcrumb__current">Premium Wireless Headphones</span>
+      </nav>
+
+      <div class="product-detail">
+
+        <div class="product-detail__gallery">
+          <img class="product-detail__main-image" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop" alt="Premium Wireless Headphones">
+          <div class="product-detail__thumbs">
+            <img class="product-detail__thumb product-detail__thumb--active" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=150&h=150&fit=crop" alt="View 1">
+            <img class="product-detail__thumb" src="https://images.unsplash.com/photo-1484704849700-f032a568e152?w=150&h=150&fit=crop" alt="View 2">
+            <img class="product-detail__thumb" src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=150&h=150&fit=crop" alt="View 3">
+            <img class="product-detail__thumb" src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=150&h=150&fit=crop" alt="View 4">
+          </div>
+        </div>
+
+        <div class="product-detail__info">
+          <p class="product-detail__category">Electronics</p>
+          <h1 class="product-detail__title">Premium Wireless Headphones</h1>
+
+          <div class="product-detail__rating">
+            <span class="product-detail__stars">★★★★★</span>
+            <span class="product-detail__reviews">4.9 out of 5 · 128 reviews</span>
+          </div>
+
+          <div class="product-detail__price-wrap">
+            <span class="product-detail__price">&#8377;149.99</span>
+            <span class="product-detail__price-old">&#8377;199.99</span>
+            <span class="product-detail__discount">25% OFF</span>
+          </div>
+
+          <p class="product-detail__description">
+            Experience studio-quality sound with active noise cancellation, 40-hour battery life, and ultra-soft memory foam ear cushions. Designed for comfort during long listening sessions — perfect for work, travel, and everyday use.
+          </p>
+
+          <div class="product-detail__options">
+
+            <div class="option-group">
+              <span class="option-group__label">Color</span>
+              <div class="option-group__choices">
+                <span class="color-swatch color-swatch--active" style="background: #1e1033;" title="Midnight Black"></span>
+                <span class="color-swatch" style="background: #e4dff0;" title="Silver White"></span>
+                <span class="color-swatch" style="background: #7c3aed;" title="Royal Violet"></span>
+              </div>
+            </div>
+
+            <div class="option-group">
+              <span class="option-group__label">Size</span>
+              <div class="option-group__choices">
+                <button class="option-btn" type="button">Standard</button>
+                <button class="option-btn option-btn--active" type="button">Over-Ear</button>
+              </div>
+            </div>
+
+            <div class="option-group">
+              <span class="option-group__label">Quantity</span>
+              <div class="quantity-selector">
+                <button class="quantity-selector__btn" type="button">−</button>
+                <input class="quantity-selector__input" type="text" value="1" readonly>
+                <button class="quantity-selector__btn" type="button">+</button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="product-detail__actions">
+            <button class="btn btn--primary btn--lg" type="button" data-add-to-cart>Add to Cart</button>
+            <a href="checkout.html" class="btn btn--outline btn--lg">Buy Now</a>
+          </div>
+
+          <div class="product-detail__features">
+            <ul class="feature-list">
+              <li class="feature-list__item"><span class="feature-list__icon">✓</span> Free shipping on orders over &#8377;499</li>
+              <li class="feature-list__item"><span class="feature-list__icon">✓</span> 30-day hassle-free returns</li>
+              <li class="feature-list__item"><span class="feature-list__icon">✓</span> 2-year manufacturer warranty</li>
+              <li class="feature-list__item"><span class="feature-list__icon">✓</span> Secure checkout</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">E-kart</p>
+          <p class="footer__text">A professional e-commerce frontend project built with HTML, CSS & JavaScript.</p>
+        </div>
+        <div>
+          <p class="footer__heading">Shop</p>
+          <ul class="footer__links">
+            <li><a href="index.html">All Products</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Best Sellers</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Support</p>
+          <ul class="footer__links">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Shipping Info</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Company</p>
+          <ul class="footer__links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 E-kart. Built with HTML, CSS & JS.</span>
+        <span>Portfolio Project</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" type="button" aria-label="Scroll to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="E-kart - Premium E-Commerce Frontend built with HTML & CSS">
+  <title>E-kart | Product Listing</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('ekart-theme');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__icon">E</span>
+        E-kart
+      </a>
+      <button class="mobile-menu-btn" type="button" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="main-nav">
+        <a href="index.html" class="nav__link nav__link--active">Shop</a>
+        <a href="#" class="nav__link">New Arrivals</a>
+        <a href="#" class="nav__link">Sale</a>
+        <a href="#" class="nav__link">About</a>
+      </nav>
+      <div class="header__search">
+        <span class="search-input__icon">🔍</span>
+        <input type="search" class="search-input" placeholder="Search products..." aria-label="Search products">
+      </div>
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <span class="theme-toggle__sun">☀️</span>
+          <span class="theme-toggle__moon">🌙</span>
+        </button>
+        <a href="cart.html" class="cart-btn">
+          🛒 Cart
+          <span class="cart-btn__badge" data-cart-count>3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__content">
+        <span class="hero__badge">Summer Collection 2026</span>
+        <h1 class="hero__title">Discover Premium Products for Every Lifestyle</h1>
+        <p class="hero__text">Curated selection of quality items with fast shipping and hassle-free returns. Built as a professional frontend showcase.</p>
+        <a href="#products" class="btn btn--primary btn--lg">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Stats -->
+  <section class="stats-bar">
+    <div class="container stats-bar__grid">
+      <div class="stat-item">
+        <span class="stat-item__icon">🚚</span>
+        <div><strong>Free Delivery</strong><span>On orders above ₹499</span></div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-item__icon">↩️</span>
+        <div><strong>Easy Returns</strong><span>30-day return policy</span></div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-item__icon">🔒</span>
+        <div><strong>Secure Payment</strong><span>100% protected checkout</span></div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-item__icon">💬</span>
+        <div><strong>24/7 Support</strong><span>Dedicated customer care</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+
+      <!-- Section Header -->
+      <div class="section-header" id="products">
+        <div>
+          <h2 class="section-header__title">All Products</h2>
+          <p class="section-header__subtitle">Showing 8 premium items</p>
+        </div>
+        <select class="sort-select" aria-label="Sort products">
+          <option value="default">Sort by: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name">Name: A–Z</option>
+        </select>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters">
+        <button class="filter-btn filter-btn--active">All</button>
+        <button class="filter-btn">Electronics</button>
+        <button class="filter-btn">Fashion</button>
+        <button class="filter-btn">Accessories</button>
+        <button class="filter-btn">Home</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid">
+
+        <article class="product-card" data-category="electronics" data-name="Premium Wireless Headphones" data-price="149.99">
+          <div class="product-card__image-wrap">
+            <span class="product-card__badge">New</span>
+            <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+            <img class="product-card__image" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" alt="Wireless Headphones">
+            <div class="product-card__quick-add">
+              <button class="btn btn--primary" type="button" data-add-to-cart>Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Electronics</p>
+            <h3 class="product-card__title"><a href="product.html">Premium Wireless Headphones</a></h3>
+            <div class="product-card__rating">
+              <span class="product-card__stars">★★★★★</span>
+              <span>(128 reviews)</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">&#8377;149.99</span>
+              <a href="product.html" class="btn btn--primary product-card__btn">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="electronics" data-name="Minimalist Smart Watch" data-price="299">
+          <div class="product-card__image-wrap">
+            <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+            <img class="product-card__image" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop" alt="Smart Watch">
+            <div class="product-card__quick-add">
+              <button class="btn btn--primary" type="button" data-add-to-cart>Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Electronics</p>
+            <h3 class="product-card__title"><a href="product.html">Minimalist Smart Watch</a></h3>
+            <div class="product-card__rating">
+              <span class="product-card__stars">★★★★☆</span>
+              <span>(89 reviews)</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">&#8377;299.00</span>
+              <a href="product.html" class="btn btn--primary product-card__btn">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="fashion" data-name="Ultra Comfort Running Shoes" data-price="89.99">
+          <div class="product-card__image-wrap">
+            <span class="product-card__badge">Sale</span>
+            <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+            <img class="product-card__image" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Running Shoes">
+            <div class="product-card__quick-add">
+              <button class="btn btn--primary" type="button" data-add-to-cart>Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Fashion</p>
+            <h3 class="product-card__title"><a href="product.html">Ultra Comfort Running Shoes</a></h3>
+            <div class="product-card__rating">
+              <span class="product-card__stars">★★★★★</span>
+              <span>(256 reviews)</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">&#8377;89.99 <span class="product-card__price-old">&#8377;120</span></span>
+              <a href="product.html" class="btn btn--primary product-card__btn">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="accessories" data-name="Classic Leather Backpack" data-price="79.5">
+          <div class="product-card__image-wrap">
+            <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+            <img class="product-card__image" src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=500&h=500&fit=crop" alt="Leather Backpack">
+            <div class="product-card__quick-add">
+              <button class="btn btn--primary" type="button" data-add-to-cart>Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Accessories</p>
+            <h3 class="product-card__title"><a href="product.html">Classic Leather Backpack</a></h3>
+            <div class="product-card__rating">
+              <span class="product-card__stars">★★★★☆</span>
+              <span>(64 reviews)</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">&#8377;79.50</span>
+              <a href="product.html" class="btn btn--primary product-card__btn">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="accessories" data-name="Polarized Aviator Sunglasses" data-price="59">
+          <div class="product-card__image-wrap">
+            <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+            <img class="product-card__image" src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=500&fit=crop" alt="Sunglasses">
+            <div class="product-card__quick-add">
+              <button class="btn btn--primary" type="button" data-add-to-cart>Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Accessories</p>
+            <h3 class="product-card__title"><a href="product.html">Polarized Aviator Sunglasses</a></h3>
+            <div class="product-card__rating">
+              <span class="product-card__stars">★★★★★</span>
+              <span>(42 reviews)</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">&#8377;59.00</span>
+              <a href="product.html" class="btn btn--primary product-card__btn">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="home" data-name="Luxury Skincare Gift Set" data-price="45">
+          <div class="product-card__image-wrap">
+            <span class="product-card__badge">New</span>
+            <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+            <img class="product-card__image" src="https://images.unsplash.com/photo-1585386959984-a415522316ef?w=500&h=500&fit=crop" alt="Skincare Set">
+            <div class="product-card__quick-add">
+              <button class="btn btn--primary" type="button" data-add-to-cart>Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Home</p>
+            <h3 class="product-card__title"><a href="product.html">Luxury Skincare Gift Set</a></h3>
+            <div class="product-card__rating">
+              <span class="product-card__stars">★★★★☆</span>
+              <span>(31 reviews)</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">&#8377;45.00</span>
+              <a href="product.html" class="btn btn--primary product-card__btn">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="electronics" data-name="Ergonomic Aluminum Laptop Stand" data-price="34.99">
+          <div class="product-card__image-wrap">
+            <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+            <img class="product-card__image" src="https://images.unsplash.com/photo-1491553895911-005665ec63af?w=500&h=500&fit=crop" alt="Laptop Stand">
+            <div class="product-card__quick-add">
+              <button class="btn btn--primary" type="button" data-add-to-cart>Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Electronics</p>
+            <h3 class="product-card__title"><a href="product.html">Ergonomic Aluminum Laptop Stand</a></h3>
+            <div class="product-card__rating">
+              <span class="product-card__stars">★★★★★</span>
+              <span>(178 reviews)</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">&#8377;34.99</span>
+              <a href="product.html" class="btn btn--primary product-card__btn">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="fashion" data-name="Organic Cotton T-Shirt" data-price="29">
+          <div class="product-card__image-wrap">
+            <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+            <img class="product-card__image" src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop" alt="Casual T-Shirt">
+            <div class="product-card__quick-add">
+              <button class="btn btn--primary" type="button" data-add-to-cart>Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__category">Fashion</p>
+            <h3 class="product-card__title"><a href="product.html">Organic Cotton T-Shirt</a></h3>
+            <div class="product-card__rating">
+              <span class="product-card__stars">★★★★☆</span>
+              <span>(95 reviews)</span>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">&#8377;29.00</span>
+              <a href="product.html" class="btn btn--primary product-card__btn">View</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" hidden>
+        <div class="empty-state__icon">🔍</div>
+        <p>No products found. Try a different search or filter.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">E-kart</p>
+          <p class="footer__text">A professional e-commerce frontend project built with HTML, CSS & JavaScript. Perfect for portfolio showcase.</p>
+          <div class="newsletter">
+            <p class="newsletter__title">Get deals in your inbox</p>
+            <form class="newsletter__form">
+              <input type="email" placeholder="Your email address" required>
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Shop</p>
+          <ul class="footer__links">
+            <li><a href="#">All Products</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Best Sellers</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Support</p>
+          <ul class="footer__links">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Shipping Info</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Company</p>
+          <ul class="footer__links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 E-kart. Built with HTML, CSS & JS.</span>
+        <span>Portfolio Project</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" type="button" aria-label="Scroll to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
